@@ -1,11 +1,11 @@
 {
-  "version": "1.7.0",
-  "notes": "Alternate names, silent references, annotations, and details pulled into the prose.",
-  "pub_date": "2026-10-10T01:46:18.250Z",
+  "version": "1.8.0",
+  "notes": "SanctuWrite is now free, with every feature open. PDF page numbers start at the first real chapter, with roman numerals, page titles or nothing before it, and the running header can show the book's title and author. Also: clearer sidebars, readable rail labels, and fixes for dragging and image resizing at UI scales other than 100%.",
+  "pub_date": "2026-12-14T19:27:18.362Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0FNL3RlMkh6eElqQjZVcGg2Wm0waVBaaHYvK25pYnRwcXBCZE1DdTAyQW1penpjODVCc1UvakxOcmQxWEJJbVpyZ2RtcjA2L2hkODlVRGJmazJIS3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTk2NzQ1CWZpbGU6U2FuY3R1V3JpdGVfMS43LjBfeDY0LXNldHVwLmV4ZQp4bzhSdjFUMTZESG8vZ2x0U05BYjRFWXJXRVhzS1VFZjdsSDF4U2x2dThXWWtaZWEzRFliYzBGVStIcnRmcnBHdXZwa00vb0xBd1dZOUZmeVNUNVRDdz09Cg==",
-      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.7.0/SanctuWrite_1.7.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0pwdGd0UzhNeWZsbWRiNHNyVjAyZWd1ME9uQlUzQjlHZmNZVFVkZktnSmtFSDdaczJFTXF2MVF5YVVHQmJOMkp1bFlXOTdXYnZyYkl2UitoK21PVFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc2MDk3CWZpbGU6U2FuY3R1V3JpdGVfMS44LjBfeDY0LXNldHVwLmV4ZQpZY2cyOGx5WE5JRUcyVEYvOEVnSElKenhPOElBVnJybFlKMyt0elk1UGczV1FuMVYvZGFYOEVnWEV4cThnd0hrSXRpWkE5cUhWU3FOWGlIR2lLRVVBZz09Cg==",
+      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.8.0/SanctuWrite_1.8.0_x64-setup.exe"
     }
   }
 }
