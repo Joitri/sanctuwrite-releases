@@ -1,11 +1,11 @@
 {
-  "version": "1.9.2",
-  "notes": "Security update: the editor and Word import are updated past known security flaws, including one in how pasted content was handled. Nothing about how writing or importing works has changed.",
-  "pub_date": "2026-12-16T18:34:31.729Z",
+  "version": "1.9.3",
+  "notes": "Importing a Word file that SanctuWrite exported now keeps its chapters, titles and scene breaks, and reads the book's title and author from its title page. Other Word documents import as before.",
+  "pub_date": "2026-12-16T20:43:06.479Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0loTzB1M2M3dTlNR1dIN1hUMjIwTkt3Zk1heGc1TUc4N0dnWkt0d1dZSFZPQmlvalVEMEIvMXJnYjhGaG84dEUydWJxZThiMWNRMnk4SjZRbXNaT3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ2MDcxCWZpbGU6U2FuY3R1V3JpdGVfMS45LjJfeDY0LXNldHVwLmV4ZQpmZGNlMEhEbmdaQ0VOdml1ckYwN0cySWg3am5HOVROSGppa1dFUlByQy9VMTRsekRlcDEwY2crYWU0ZE1oS21xUXBOTXNJaW1ZbUtxcDNVbHJXQkpDdz09Cg==",
-      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.2/SanctuWrite_1.9.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0RWUkFKc1NJanNLU2dLaEt3NDc2Z0RjVWt2ckdXZnEyZmUxWEVhVFJsM1BiT05tM3hPZDlRb2RpampVTFZXaVZBQTB5bUU3ZDVXWStrbFJEQXp1SFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzNzg1CWZpbGU6U2FuY3R1V3JpdGVfMS45LjNfeDY0LXNldHVwLmV4ZQorZk1iNXgrTHluaGg3VTNSWndMazdXeUk1Q255YWwyMzR4dUZJdVBZaVYrNkhUd3hCeHVhYnduSzVBWUhVWmdkOTVYUkRobEJQT0dSUlpMR0NKS0NEZz09Cg==",
+      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.3/SanctuWrite_1.9.3_x64-setup.exe"
     }
   }
 }
