@@ -1,11 +1,11 @@
 {
-  "version": "1.9.0",
-  "notes": "Read aloud: press the speaker button at the end of the toolbar, or Ctrl+Shift+S, to hear the highlighted text or the current scene. Choose the voice and speed in Settings > General. Only voices installed on this computer are used.",
-  "pub_date": "2026-12-16T17:45:19.926Z",
+  "version": "1.9.1",
+  "notes": "Check for updates is now on the start screen as well as in Settings, so an update can always be reached. Builds also now check for the mistake that made the Settings window crash in an earlier test build.",
+  "pub_date": "2026-12-16T18:11:15.834Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0dxZEdQOHU0eUhWbjR0dW54eHZkdUVpaUdId3pFc0RZK3VBQmU3Wityd2ZZb2tPZnZnRXpWVE84WVQ5TDFNQjhRR0tyYkRZV29PVm8rSUtObnZ2dWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQzMTE5CWZpbGU6U2FuY3R1V3JpdGVfMS45LjBfeDY0LXNldHVwLmV4ZQpsWG5HL3VUaE9saEE2bmRoVERlekdyYWhuSXl6clpqaTUzNkdLSVZZeFh2OFZmTFB4QnF2VmQzazh6djBvdHlVYml1c01FWHlwN0oveDNCRTdJZThBUT09Cg==",
-      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.0/SanctuWrite_1.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM09Qb2VMWkdDbFNpeTU4bVc2REVtOFhtS000bnJtOVdYWlFWUXYyamZXOGNsV3crMmxLNnRvc0J3akZuRXNzLzBFVlRJdW9JbzlkSUI3RDVVMXcrNGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ0Njc1CWZpbGU6U2FuY3R1V3JpdGVfMS45LjFfeDY0LXNldHVwLmV4ZQpLR2JlVlMxSHBtSEtYZHk5bTNrWTUwdHVjSWpqbWI1azI1K0dhWEYxQjF6RkRXYzBPSFJ5MFZWYTZpWWhvQndCLzlxNmcwRVNabkpHdGM2N1dsdTRDUT09Cg==",
+      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.1/SanctuWrite_1.9.1_x64-setup.exe"
     }
   }
 }
