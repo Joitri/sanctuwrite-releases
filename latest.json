@@ -1,11 +1,11 @@
 {
-  "version": "1.9.3",
-  "notes": "Importing a Word file that SanctuWrite exported now keeps its chapters, titles and scene breaks, and reads the book's title and author from its title page. Other Word documents import as before.",
-  "pub_date": "2026-12-16T20:43:06.479Z",
+  "version": "1.9.4",
+  "notes": "Read aloud can now say your book's invented words properly: list a word and how it should sound under Settings > General > Read aloud > Pronunciations. There is also a new guide to adding more voices (Get more voices...). New voices appear after restarting SanctuWrite.",
+  "pub_date": "2026-12-16T21:08:38.683Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0RWUkFKc1NJanNLU2dLaEt3NDc2Z0RjVWt2ckdXZnEyZmUxWEVhVFJsM1BiT05tM3hPZDlRb2RpampVTFZXaVZBQTB5bUU3ZDVXWStrbFJEQXp1SFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUzNzg1CWZpbGU6U2FuY3R1V3JpdGVfMS45LjNfeDY0LXNldHVwLmV4ZQorZk1iNXgrTHluaGg3VTNSWndMazdXeUk1Q255YWwyMzR4dUZJdVBZaVYrNkhUd3hCeHVhYnduSzVBWUhVWmdkOTVYUkRobEJQT0dSUlpMR0NKS0NEZz09Cg==",
-      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.3/SanctuWrite_1.9.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0RHdkxKajNaNWgxckVER3o2WkFTK01MV2c1V0wwaXcrNUNROW51bzV6L1JYa2hXRnF0dHBmR3ZuNHlndURJcHovZ0IrY3BhaUFndytMMEU0bysvYUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU1MzE4CWZpbGU6U2FuY3R1V3JpdGVfMS45LjRfeDY0LXNldHVwLmV4ZQpteDVBRFFQRUlibEpjN0xTUkJ1ZzdsNTQ1anAyR05MckJiLzQ0ZFovRDBpZnZNQnhjMU1QWml3aDZrak15bVNoVWJmcnRLZWxPSWVibm1NNUFTWGdCZz09Cg==",
+      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.4/SanctuWrite_1.9.4_x64-setup.exe"
     }
   }
 }
