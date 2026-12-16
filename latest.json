@@ -1,11 +1,11 @@
 {
-  "version": "1.9.1",
-  "notes": "Check for updates is now on the start screen as well as in Settings, so an update can always be reached. Builds also now check for the mistake that made the Settings window crash in an earlier test build.",
-  "pub_date": "2026-12-16T18:11:15.834Z",
+  "version": "1.9.2",
+  "notes": "Security update: the editor and Word import are updated past known security flaws, including one in how pasted content was handled. Nothing about how writing or importing works has changed.",
+  "pub_date": "2026-12-16T18:34:31.729Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM09Qb2VMWkdDbFNpeTU4bVc2REVtOFhtS000bnJtOVdYWlFWUXYyamZXOGNsV3crMmxLNnRvc0J3akZuRXNzLzBFVlRJdW9JbzlkSUI3RDVVMXcrNGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ0Njc1CWZpbGU6U2FuY3R1V3JpdGVfMS45LjFfeDY0LXNldHVwLmV4ZQpLR2JlVlMxSHBtSEtYZHk5bTNrWTUwdHVjSWpqbWI1azI1K0dhWEYxQjF6RkRXYzBPSFJ5MFZWYTZpWWhvQndCLzlxNmcwRVNabkpHdGM2N1dsdTRDUT09Cg==",
-      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.1/SanctuWrite_1.9.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSWm1JY01lS0RnM0loTzB1M2M3dTlNR1dIN1hUMjIwTkt3Zk1heGc1TUc4N0dnWkt0d1dZSFZPQmlvalVEMEIvMXJnYjhGaG84dEUydWJxZThiMWNRMnk4SjZRbXNaT3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDQ2MDcxCWZpbGU6U2FuY3R1V3JpdGVfMS45LjJfeDY0LXNldHVwLmV4ZQpmZGNlMEhEbmdaQ0VOdml1ckYwN0cySWg3am5HOVROSGppa1dFUlByQy9VMTRsekRlcDEwY2crYWU0ZE1oS21xUXBOTXNJaW1ZbUtxcDNVbHJXQkpDdz09Cg==",
+      "url": "https://github.com/Joitri/sanctuwrite-releases/releases/download/v1.9.2/SanctuWrite_1.9.2_x64-setup.exe"
     }
   }
 }
